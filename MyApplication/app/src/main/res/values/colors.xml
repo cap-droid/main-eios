@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="logo">#6C3F99</color>
+    <color name="l">#2b306c</color>
+    <color name="ll">#D09D166F</color>
+    <color name="lll">#512A73</color>
+    <color name="p">#1565C0</color>
+    <color name="gold">#f8ba32</color>
+    <color name="logo1">#6F2FAB</color>
+    <color name="logo2">#7E41B4</color>
+    <color name="logo3">#EEEEEF</color>
+</resources>

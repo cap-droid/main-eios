@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/item"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clickable="true"
+    android:focusable="true"
+    android:elevation="4dp"
+    android:layout_marginBottom="1dp"
+    android:background="@drawable/item_background_material">
+
+    <TextView
+        android:id="@+id/sequenceNumberTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:text="1"
+        android:background="@drawable/rounded_background"
+        android:textColor="@color/logo3"
+        android:textSize="15sp"
+        android:paddingHorizontal="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/avatarImageView"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_shape"
+            android:clipToOutline="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/baseline_person_24"
+
+            android:layout_marginStart="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/sequenceNumberTextView"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/timeTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="15dp"
+            android:text="15:25-16:55"
+            android:textColor="#666666"
+            android:textSize="14sp"
+            android:layout_marginTop="3dp"
+            app:layout_constraintBottom_toTopOf="@id/subjectTextView"
+            app:layout_constraintStart_toEndOf="@id/avatarImageView"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/auditoriumTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            app:layout_constraintStart_toEndOf="@id/timeTextView"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginStart="13dp"
+            android:text="413 (к.1)"
+            android:textStyle="bold"
+            android:textColor="#666666"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/subjectTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Очень длинный текст, который совсем не помещается в две строки"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginVertical="4dp"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="15dp"
+            android:textColor="@color/black"
+            app:layout_constraintBottom_toTopOf="@id/teacherNameTextView"
+            app:layout_constraintStart_toEndOf="@id/avatarImageView"
+            app:layout_constraintTop_toBottomOf="@id/timeTextView"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:ellipsize="end"
+            android:maxLines="2"/>
+
+        <TextView
+            android:id="@+id/teacherNameTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Last message"
+            android:textColor="#666666"
+            android:textSize="14sp"
+            android:layout_marginStart="15dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/avatarImageView"
+            app:layout_constraintTop_toBottomOf="@id/subjectTextView"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="3dp"
+            android:ellipsize="end"
+            android:maxLines="2"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
